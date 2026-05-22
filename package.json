@@ -1,0 +1,14 @@
+{
+  "name": "it_academy_homework",
+  "version": "1.0.0",
+  "description": "changes in README in newFeature branch",
+  "main": "main.js",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "author": "barbachev_kost",
+  "license": "ISC",
+  "dependencies": {
+    "fs-extra": "^11.3.5"
+  }
+}
