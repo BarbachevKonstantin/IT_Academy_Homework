@@ -1,0 +1,17 @@
+{
+  "name": "it_academy_homework",
+  "version": "1.0.0",
+  "description": "changes in README in main",
+  "main": "main.js",
+  "dependencies": {
+    "fs-extra": "^11.3.5",
+    "graceful-fs": "^4.2.11",
+    "jsonfile": "^6.2.1",
+    "universalify": "^2.0.1"
+  },
+  "scripts": {
+    "start": "node start.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

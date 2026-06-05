@@ -1,0 +1,16 @@
+const fs = require("fs-extra");
+fs.ensureDirSync("./newDir1");
+fs.ensureFileSync("./newDir1/text.txt");
+fs.ensureDirSync("./newDir2");
+fs.moveSync("./newDir1/text.txt", "./newDir2/text.txt");
+fs.ensureDirSync("./newDir3");
+fs.copySync("./newDir2/text.txt", "./newDir3/text.txt");
+fs.writeJSONSync("./newDir1/file.json", { name: "myName" });
+const obj = fs.readJsonSync("./newDir1/file.json"); // или только console.log(fs.readJsonSync("./newDir1/file.json"));
+console.log(obj);
+fs.emptyDirSync("./newDir1");
+fs.emptyDirSync("./newDir2");
+fs.emptyDirSync("./newDir3");
+fs.removeSync("./newDir1");
+fs.removeSync("./newDir2");
+fs.removeSync("./newDir3");
