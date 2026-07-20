@@ -1,0 +1,17 @@
+{
+  "name": "playwright-pom-homework",
+  "version": "1.0.0",
+  "description": "changes in README in main",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {"test" : "playwright test tests/todomvc.spec.js"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
