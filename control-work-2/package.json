@@ -1,0 +1,27 @@
+{
+  "name": "control-work-2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    
+    "test:all" : "playwright test",
+
+    "test:auth" : "playwright test tests/auth.spec.js",
+    "test:cart" : "playwright test tests/cart.spec.js",
+    "test:home" : "playwright test tests/home.spec.js",
+    "test:products" : "playwright test tests/products.spec.js",
+    "test:search" : "playwright test tests/search.spec.js",
+    "test:subscription" : "playwright test tests/subscription.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
