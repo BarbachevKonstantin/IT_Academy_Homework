@@ -1,0 +1,47 @@
+{
+  "name": "control-work-2",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test:regression": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:api": "playwright test --grep @api",
+
+    "test:auth": "playwright test tests/ui/auth.spec.js",
+    "test:cart": "playwright test tests/ui/cart.spec.js",
+    "test:home": "playwright test tests/ui/home.spec.js",
+    "test:products": "playwright test tests/ui/products.spec.js",
+    "test:search": "playwright test tests/ui/search.spec.js",
+    "test:subscription": "playwright test tests/ui/subscription.spec.js",
+    "test:contact_us": "playwright test tests/ui/contact_us.spec.js",
+    "test:review": "playwright test tests/ui/product_review.spec.js",
+    "test:filter": "playwright test tests/ui/filter.spec.js",
+    "test:navigation": "playwright test tests/ui/navigation.spec.js",
+    "test:checkout": "playwright test tests/ui/checkout.spec.js",
+
+    "test:api:users": "playwright test tests/api/users.spec.js",
+
+    "test:headed": "playwright test --headed",
+    "report": "playwright show report",
+    
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "eslint": "^9.39.5",
+    "globals": "^17.9.0",
+    "prettier": "^3.9.6"
+  }
+}
