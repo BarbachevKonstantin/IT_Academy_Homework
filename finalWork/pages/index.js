@@ -1,0 +1,11 @@
+export { default as HomePage } from './HomePage.js';
+export { default as SignupPage } from './SignupPage.js';
+export { default as LoginPage } from './LoginPage.js';
+export { default as ProductsPage } from './ProductsPage.js';
+export { default as ProductDetailsPage } from './ProductDetailsPage.js';
+export { default as CartPage } from './CartPage.js';
+export { default as ContactPage } from './ContactPage.js';
+export { default as AccountCreatedPage } from './AccountCreatedPage.js';
+export { default as CheckoutPage } from './CheckoutPage.js';
+export { default as PaymentPage } from './PaymentPage.js';
+export { default as PaymentDonePage } from './PaymentDonePage.js';
