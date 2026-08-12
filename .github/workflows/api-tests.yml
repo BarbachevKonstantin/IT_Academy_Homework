@@ -20,20 +20,26 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: finalWork/package-lock.json
 
       - name: Install dependencies
+        working-directory: ./finalWork
         run: npm ci
 
       - name: Run lint
+        working-directory: ./finalWork
         run: npm run lint
 
       - name: Check formatting
+        working-directory: ./finalWork
         run: npm run format:check
 
       - name: Install Playwright browsers
+        working-directory: ./finalWork
         run: npx playwright install --with-deps
 
       - name: Run API tests
+        working-directory: ./finalWork
         run: npm run test:api:users
 
       - name: Upload Playwright report
@@ -41,5 +47,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: api-test-report
-          path: playwright-report/
+          path: finalWork/playwright-report/
           retention-days: 7
